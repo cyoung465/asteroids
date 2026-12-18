@@ -12,6 +12,8 @@ It's pretty basic - no menu or lives; you die and it closes. Will work on adding
 
 ## Setup
 
+Pull this repo down, then:
+
 Install dependencies and create the local environment:
 
 ```bash
